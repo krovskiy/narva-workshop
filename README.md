@@ -45,6 +45,7 @@ on the server:
 sudo mkdir -p /var/www/narva-workshop
 sudo tar -xzf /tmp/narva-workshop.tar.gz -C /var/www/narva-workshop
 sudo chmod -R a+rX /var/www/narva-workshop
+sudo mkdir -p /etc/nginx/snippets
 sudo cp /var/www/narva-workshop/deploy/nginx-static.conf /etc/nginx/snippets/narva-workshop.conf
 ```
 
