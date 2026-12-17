@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="288" viewBox="0 0 256 288" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Cybersecurity cat shield badge</title>
+  <desc id="desc">A pixel-art white cat on a magenta and burgundy shield.</desc>
+  <path fill="#342b60" d="M16 16h224v144h-8v32h-8v24h-16v24h-24v16h-24v16H96v-16H72v-16H48v-24H32v-24h-8v-32h-8z"/>
+  <path fill="#e4067e" d="M32 32h192v128h-8v32h-8v16h-16v24h-24v16h-24v8h-32v-8H88v-16H64v-24H48v-16h-8v-32h-8z"/>
+  <path fill="#aa1352" d="M48 48h160v112h-8v24h-8v16h-16v16h-16v16h-16v8h-32v-8H96v-16H80v-16H64v-16h-8v-24h-8z"/>
+  <path fill="#ffffff" d="M64 72h24v16h16v8h48v-8h16V72h24v88h-8v16h-16v8H88v-8H72v-16h-8z"/>
+  <path fill="#9396b0" d="M72 80h8v16h8v8H72zm112 0h-8v16h-8v8h16z"/>
+  <path fill="#342b60" d="M88 120h16v16H88zm64 0h16v16h-16zm-32 24h16v8h-16zm-8 8h8v8h-8zm24 0h8v8h-8z"/>
+  <path fill="#4dbed2" d="M56 144h24v8H56zm0 16h24v8H56zm120-16h24v8h-24zm0 16h24v8h-24z"/>
+  <path fill="#ffffff" d="M112 200h32v8h-32zm8 16h16v8h-16z"/>
+</svg>

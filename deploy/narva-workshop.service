@@ -1,0 +1,20 @@
+[Unit]
+Description=Narva cybersecurity workshop
+After=network.target
+
+[Service]
+Type=simple
+User=dima
+WorkingDirectory=/var/www/narva-workshop
+Environment=HOST=127.0.0.1
+Environment=PORT=3080
+ExecStart=/usr/bin/node /var/www/narva-workshop/server.js
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
